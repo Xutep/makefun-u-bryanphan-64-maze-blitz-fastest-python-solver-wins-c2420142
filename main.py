@@ -73,28 +73,28 @@ def _solve_one(grid, s, e, W):
         for cur in fe:
             nb = cur - 1
             dv = dist[nb]
-            if dv == 0:
+            if not dv:
                 dist[nb] = nd
                 ap(nb)
             elif dv > 1:
                 return de + dv - 1
             nb = cur + 1
             dv = dist[nb]
-            if dv == 0:
+            if not dv:
                 dist[nb] = nd
                 ap(nb)
             elif dv > 1:
                 return de + dv - 1
             nb = cur - W
             dv = dist[nb]
-            if dv == 0:
+            if not dv:
                 dist[nb] = nd
                 ap(nb)
             elif dv > 1:
                 return de + dv - 1
             nb = cur + W
             dv = dist[nb]
-            if dv == 0:
+            if not dv:
                 dist[nb] = nd
                 ap(nb)
             elif dv > 1:
